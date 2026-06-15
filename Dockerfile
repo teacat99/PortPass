@@ -29,7 +29,7 @@ RUN CGO_ENABLED=0 go build \
       ./cmd/server/
 
 # ---- Stage 3: runtime ----
-FROM alpine:3.23
+FROM alpine:3.24
 # iptables-legacy is shipped alongside iptables (nft backend) so the
 # entrypoint can pick whichever matches the host. CentOS 7/RHEL 7 / Ubuntu
 # 18.04 / OpenWrt etc. still rely on legacy xtables, while Debian 11+ /
